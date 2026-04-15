@@ -1,5 +1,4 @@
-# .dotfiles
-My shell dotfiles
+
 # My Dotfiles
 These are my dotfile configuration files for different software in Bash.
 ## .nanorc
